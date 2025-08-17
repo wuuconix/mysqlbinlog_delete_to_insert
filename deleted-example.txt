@@ -1,0 +1,66 @@
+### DELETE FROM `database`.`coupon_record`
+### WHERE
+###   @1=33113 /* INT meta=0 nullable=0 is_null=0 */
+###   @2=22137 /* INT meta=0 nullable=1 is_null=0 */
+###   @3=6412 /* INT meta=0 nullable=1 is_null=0 */
+###   @4=521049 /* INT meta=0 nullable=1 is_null=0 */
+###   @5=3085 /* INT meta=0 nullable=1 is_null=0 */
+###   @6='【新店特惠】棋牌包厢全天畅打3小时( ¥19.9)' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @7=19.9                 /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @8=16.90 /* DECIMAL(10,2) meta=2562 nullable=1 is_null=0 */
+###   @9=0.00 /* DECIMAL(10,2) meta=2562 nullable=1 is_null=0 */
+###   @10=0                    /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @11=0                    /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @12=1751863254 /* INT meta=0 nullable=1 is_null=0 */
+###   @13=1759639254 /* INT meta=0 nullable=1 is_null=0 */
+###   @14=1751863279 /* INT meta=0 nullable=1 is_null=0 */
+###   @15=1751863254 /* INT meta=0 nullable=1 is_null=0 */
+###   @16=1 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @17=3 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @18=1 /* INT meta=0 nullable=1 is_null=0 */
+###   @19=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @20=3 /* INT meta=0 nullable=1 is_null=0 */
+###   @21=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @22='CV3b35oYVvtCQrer' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @23='' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @24=NULL /* VARSTRING(765) meta=765 nullable=1 is_null=1 */
+###   @25=NULL /* INT meta=0 nullable=1 is_null=1 */
+###   @26=NULL /* INT meta=0 nullable=1 is_null=1 */
+###   @27='3890074288' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @28=1 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @29=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @30=0 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @31=0 /* INT meta=0 nullable=1 is_null=0 */
+### DELETE FROM `database`.`coupon_record`
+### WHERE
+###   @1=33205 /* INT meta=0 nullable=0 is_null=0 */
+###   @2=22137 /* INT meta=0 nullable=1 is_null=0 */
+###   @3=6412 /* INT meta=0 nullable=1 is_null=0 */
+###   @4=521092 /* INT meta=0 nullable=1 is_null=0 */
+###   @5=3085 /* INT meta=0 nullable=1 is_null=0 */
+###   @6='【新店特惠】棋牌包厢全天畅打3小时( ¥19.9)' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @7=19.9                 /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @8=16.90 /* DECIMAL(10,2) meta=2562 nullable=1 is_null=0 */
+###   @9=0.00 /* DECIMAL(10,2) meta=2562 nullable=1 is_null=0 */
+###   @10=0                    /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @11=0                    /* FLOAT meta=4 nullable=1 is_null=0 */
+###   @12=1751881397 /* INT meta=0 nullable=1 is_null=0 */
+###   @13=1759657397 /* INT meta=0 nullable=1 is_null=0 */
+###   @14=1751881484 /* INT meta=0 nullable=1 is_null=0 */
+###   @15=1751881397 /* INT meta=0 nullable=1 is_null=0 */
+###   @16=1 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @17=3 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @18=1 /* INT meta=0 nullable=1 is_null=0 */
+###   @19=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @20=3 /* INT meta=0 nullable=1 is_null=0 */
+###   @21=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @22='m8rR8X1N8w188xRR' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @23='' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @24=NULL /* VARSTRING(765) meta=765 nullable=1 is_null=1 */
+###   @25=NULL /* INT meta=0 nullable=1 is_null=1 */
+###   @26=NULL /* INT meta=0 nullable=1 is_null=1 */
+###   @27='4608779912' /* VARSTRING(765) meta=765 nullable=1 is_null=0 */
+###   @28=1 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @29=0 /* INT meta=0 nullable=1 is_null=0 */
+###   @30=0 /* TINYINT meta=0 nullable=1 is_null=0 */
+###   @31=0 /* INT meta=0 nullable=1 is_null=0 */
